@@ -77,11 +77,11 @@ h1, p, figure { margin: 0; }
 
 /* ---------- 1. Title ---------- */
 .s-title { background: var(--brand); color: var(--on-brand); }
-.s-title .copy { position: absolute; left: 120px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+.s-title .copy { position: absolute; left: 120px; top: 0; bottom: 0; padding-bottom: 14px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
 .s-title h1 { font-size: 150px; line-height: 150px; font-weight: 700; letter-spacing: -.02em; }
 .s-title h1 span { display: inline-block; margin-right: .22em; }
-.s-title .sub { font-size: 44px; line-height: 56px; color: var(--tint); }
-.s-title .by { font-size: 28px; color: var(--tint); margin-top: 40px; }
+.s-title .sub { margin-top: 20px; font-size: 64px; line-height: 76px; color: var(--tint); }
+.s-title .by { position: absolute; left: 0; bottom: 106px; margin: 0; font-size: 48px; line-height: 60px; color: var(--tint); white-space: nowrap; }
 .s-title .strip { position: absolute; top: 0; right: 0; bottom: 0; width: 96px; display: flex; flex-direction: column; }
 .s-title .strip div { transform-origin: top; }
 .s-title.active h1 span { animation: riseIn .9s var(--ease-out) both; }
@@ -222,10 +222,12 @@ h1, p, figure { margin: 0; }
 .s-close .bubble.green { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .s-close1 h2 { top: 210px; font-size: 88px; line-height: 104px; }
 .s-close1 h2 .l2 { display: block; color: var(--accent); }
-.s-close1 .b { top: 590px; width: 500px; height: 200px; font-size: 48px; line-height: 56px; padding: 0 36px; opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+.s-close1 .b { top: 590px; width: 500px; height: 200px; font-size: 48px; line-height: 56px; padding: 0 36px; }
 .s-close1 .b1 { left: 150px; } .s-close1 .b2 { left: 710px; } .s-close1 .b3 { left: 1270px; }
-.s-close1.step-1 .b { opacity: 1; transform: none; }
-.s-close1 .b2 { transition-delay: .6s; } .s-close1 .b3 { transition-delay: 1.2s; }
+/* plays by itself: title, then the three habits one after the other */
+.s-close1.active .b1 { animation: seqIn .6s var(--ease-out) 1.3s both; }
+.s-close1.active .b2 { animation: seqIn .6s var(--ease-out) 1.9s both; }
+.s-close1.active .b3 { animation: seqIn .6s var(--ease-out) 2.5s both; }
 .s-close2 h2 { top: 120px; }
 .s-close2 .lab { position: absolute; margin: 0; }
 .s-close2 .pic { position: absolute; top: 330px; width: 760px; height: 428px; box-shadow: 0 0 0 6px var(--rule); background: #fff; overflow: hidden; }
@@ -289,7 +291,7 @@ body.idle #hint { opacity: 0; }
   .s-order .bB, .s-order .bG { opacity: 0 !important; }
   .s-plain .labP, .s-plain .arr { opacity: 1 !important; }
   .s-plain .pl { clip-path: none !important; transform: none !important; }
-  .s-close1 .b { opacity: 1 !important; transform: none !important; }
+  .s-close1.active .b { animation: none !important; opacity: 1 !important; transform: none !important; }
   .s-close2.active * { animation: none !important; opacity: 1 !important; transform: none !important; }
   #notes, #hint { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
