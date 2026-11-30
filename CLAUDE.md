@@ -42,7 +42,7 @@ An earlier cloud session got a GitHub 403 (`repo_not_connected`). The Claude Git
 
 ## Open decisions
 
-- **Slide 9 shows a wage figure.** The LMC07 "Impact of the project" slide still shows "£280,000 in salaries". The CSIS tool name and the MELCOM logo are blurred in the image. The user chose to leave the figure visible, but the site is public, so raise it again if the deck is going outside the company.
+- **Slide 9 has blurred numbers.** The LMC07 "Impact of the project" slide has the CSIS tool name, the MELCOM logo and the three figures (lines processed, labour hours, salaries) blurred. The 5 and 30,000 items/hour, 30% and 9,600 workers figures stay visible.
 - **Slide 10 is a dummy.** It carries an amber "Dummy slide" label and is live on the public site until it is replaced.
 
 ## Decisions that look odd but are on purpose

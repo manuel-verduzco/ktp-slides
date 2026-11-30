@@ -38,10 +38,10 @@ In the browser, print the page (Ctrl+P), choose "Save as PDF", set margins to No
 
 ## Assets
 
-- `assets/img/` holds slides exported from your own LMC01, LMC03 and LMC07 decks. They were checked for money values, names and email addresses before being included, and the internal system name (CSIS) was masked on those two. The scraper-tool slide (slide 9) is the original with the CSIS name and the MELCOM logo blurred; it still shows a wage figure.
+- `assets/img/` holds slides exported from your own LMC01, LMC03 and LMC07 decks. They were checked for money values, names and email addresses before being included, and the internal system name (CSIS) was masked on those two. The scraper-tool slide (slide 9) is the original with the CSIS name and the MELCOM logo blurred; the numbers (lines processed, labour hours, salaries) are blurred too.
 - `assets/fonts/` holds DM Sans (SIL Open Font License, licence text included).
 8. **Plain words: 3000x.** (exploratory) Your LMC03 "3000x faster" slide, full frame, with a green "Plain words" pill.
-9. **Plain words: Tool, Purpose, Impact.** (exploratory) Your LMC07 scraper-tool slide, as originally presented (CSIS name and MELCOM logo blurred; the wage figure is left visible).
+9. **Plain words: Tool, Purpose, Impact.** (exploratory) Your LMC07 scraper-tool slide, as originally presented (CSIS name, MELCOM logo and the three figures for lines, hours and salaries blurred).
 10. **Dummy slide: Say what you would do next.** (placeholder) A heading only, standing in for the missing slide on proactivity and ownership. See To do.
 11. **Closing 1: LMC meetings are the perfect place to practise your craft.** (draft) Click: three green bubbles arrive one after another: "Lead with your result", "Say it in plain words", "Say what you would do next".
 12. **Closing 2: Same meeting. Two years apart.** (draft) The LMC01 flowchart ("Then"); click: the LMC07 workflow ("Now") and "Same person. Same meeting. Practice shows."
