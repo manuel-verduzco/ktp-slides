@@ -226,8 +226,6 @@ h1, p, figure { margin: 0; }
 .s-close1 .b1 { left: 150px; } .s-close1 .b2 { left: 710px; } .s-close1 .b3 { left: 1270px; }
 .s-close1.step-1 .b { opacity: 1; transform: none; }
 .s-close1 .b2 { transition-delay: .6s; } .s-close1 .b3 { transition-delay: 1.2s; }
-.s-dummy h2 { top: 470px; }
-.s-dummy .lab { position: absolute; left: 0; right: 0; width: max-content; margin: 0 auto; top: 380px; }
 .s-close2 h2 { top: 120px; }
 .s-close2 .lab { position: absolute; margin: 0; }
 .s-close2 .pic { position: absolute; top: 330px; width: 760px; height: 428px; box-shadow: 0 0 0 6px var(--rule); background: #fff; overflow: hidden; }
@@ -288,3 +286,20 @@ body.idle #hint { opacity: 0; }
   #notes, #hint { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- 10. Say what you would do next (LMC07 Future action: main points, then the detail wipes in) ---------- */
+.s-next .nx-title { position: absolute; left: 160px; top: 30px; margin: 0; font-size: 64px; line-height: 80px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
+.s-next .full { clip-path: inset(0 0 100% 0); transition: clip-path 1.8s linear; }
+.s-next.step-1 .full { clip-path: inset(0 0 0 0); }
+.s-next.active .nx-title { animation: riseIn 1s var(--ease-out) .2s both; }
+.s-next.active img:first-of-type { animation: kenIn 1.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .s-next .full { clip-path: none !important; } }
+
+/* 10. footnote: an estimate is fine */
+.s-ask .est { position: absolute; left: 120px; right: 120px; top: 830px; font-size: 48px; line-height: 64px; font-weight: 500; letter-spacing: -.01em; color: var(--ink); }
+.s-ask .est b { color: var(--accent); font-weight: 700; }
+.slide.s-ask .show-1 { transition-delay: 1.6s; }
+.s-ask h2 { top: 159px; }
+.s-ask .lab { top: 295px; }
+.s-ask .est { top: 850px; }
+

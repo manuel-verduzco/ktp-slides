@@ -8,13 +8,13 @@ The HTML slide deck for the talk "Simple is better": presenting results to the p
 
 ## First step in every session
 
-Cloud sessions can start from an old copy of this repo. Before any work, run `git fetch origin` and base your branch on `origin/main` (for example `git checkout -B draft origin/main`). Check that `git log --oneline -3` shows the latest commit and that `CLAUDE.md` and slides 1 to 13 are in the working folder.
+Cloud sessions can start from an old copy of this repo. Before any work, run `git fetch origin` and base your branch on `origin/main` (for example `git checkout -B draft origin/main`). Check that `git log --oneline -3` shows the latest commit and that `CLAUDE.md` and slides 1 to 14 are in the working folder.
 
 ## Where it stands
 
 - Slides 1 to 9 are built.
-- Slide 10 is a **dummy placeholder** for "Say what you would do next". Still to build: proactivity and ownership, bring the next step before anyone asks.
-- Slides 11 to 13 are the closing set: practise at LMC meetings, same meeting two years apart, "Simple is better." with the challenge "Next meeting: pick one slide and make it simpler."
+- Slide 10 is the intro for the third habit (slide-7 layout: red "Wait to be asked" questions, click, green "Say it first" answers; example wording only). Slide 11 is the example: "Say what you would do next." The user's LMC07 "Future action" slide in the slide-3 frame (two images in `assets/img`: full, and main points only); one click wipes the sub-points in from the top. The user approved using this slide image; it has no names, money, CSIS or MELCOM.
+- Slides 12 to 14 are the closing set: practise at LMC meetings, same meeting two years apart, "Simple is better." with the challenge "Next meeting: pick one slide and make it simpler."
 - `README.md` lists every slide, the keys, and a To do section.
 
 ## Style to keep
@@ -43,7 +43,6 @@ An earlier cloud session got a GitHub 403 (`repo_not_connected`). The Claude Git
 ## Open decisions
 
 - **Slide 9 has blurred numbers.** The LMC07 "Impact of the project" slide has the CSIS tool name, the MELCOM logo and the three figures (lines processed, labour hours, salaries) blurred. The 5 and 30,000 items/hour, 30% and 9,600 workers figures stay visible.
-- **Slide 10 is a dummy.** It carries an amber "Dummy slide" label and is live on the public site until it is replaced.
 
 ## Decisions that look odd but are on purpose
 
