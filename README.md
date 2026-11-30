@@ -22,7 +22,7 @@ The URL hash follows the slide (`index.html#3`), so a refresh keeps your place.
 4. **LMC07 "Our final workflow".** Pushes in from the right.
 5. **Both.** The workflow shrinks aside and the flowchart slides in next to it. Click to reveal the verdicts.
 6. **It's your project. Lead with your results.** (exploratory) Gather, Build and Results in a row. Click: Results grows and swallows the other two, then two bullets: have extra slides prepared for the details in case you get asked, and you can always expand inside your Executive Summaries.
-7. **Say it in plain words.** (exploratory) Five jargon terms in white bubbles. First click: green plain-language versions slide out of the first three (Fine-tuning, Overfitting, False positive), top to bottom. Second click: the last two (NSN, NCAGE, from your own role) get theirs. Hold the second click to use them as live examples first.
+7. **Say it in plain words.** (exploratory) Four jargon terms in white bubbles. First click: green plain-language versions slide out of the first two (Fine-tuning, Overfitting), top to bottom. Second click: the last two (NSN, NCAGE, from your own role) get theirs. Hold the second click to use them as live examples first.
 
 ## Moving things around
 
