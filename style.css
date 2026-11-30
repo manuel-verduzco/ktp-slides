@@ -230,18 +230,25 @@ h1, p, figure { margin: 0; }
 .s-close2 .lab { position: absolute; margin: 0; }
 .s-close2 .pic { position: absolute; top: 330px; width: 760px; height: 428px; box-shadow: 0 0 0 6px var(--rule); background: #fff; overflow: hidden; }
 .s-close2 .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.s-close2 .pA { left: 120px; } .s-close2 .pB { left: 1040px; opacity: 0; transform: translateX(60px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
-.s-close2 .tA { left: 120px; top: 262px; } .s-close2 .tB { left: 1040px; top: 262px; opacity: 0; transition: opacity .6s .2s; }
-.s-close2 .arrow { position: absolute; left: 880px; top: 500px; width: 160px; text-align: center; font-size: 72px; color: var(--muted); opacity: 0; transition: opacity .6s; }
-.s-close2 .cap { position: absolute; left: 120px; right: 120px; top: 840px; margin: 0; text-align: center; font-size: 60px; line-height: 70px; font-weight: 700; color: var(--accent); opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out) .4s, transform .8s var(--ease-out) .4s; }
-.s-close2.step-1 .pB, .s-close2.step-1 .tB, .s-close2.step-1 .arrow, .s-close2.step-1 .cap { opacity: 1; transform: none; }
+.s-close2 .pA { left: 120px; } .s-close2 .pB { left: 1040px; }
+.s-close2 .tA { left: 120px; top: 262px; } .s-close2 .tB { left: 1040px; top: 262px; }
+.s-close2 .arrow { position: absolute; left: 880px; top: 500px; width: 160px; text-align: center; font-size: 72px; color: var(--muted); }
+.s-close2 .cap { position: absolute; left: 120px; right: 120px; top: 840px; margin: 0; text-align: center; font-size: 60px; line-height: 70px; font-weight: 700; color: var(--accent); }
+/* plays by itself, one item after the other: Then, arrow, Now, caption */
+@keyframes seqIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes seqInR { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
+.s-close2.active .tA, .s-close2.active .pA, .s-close2.active .arrow { animation: seqIn .6s var(--ease-out) .6s both; }
+.s-close2.active .tB { animation: seqIn .5s var(--ease-out) 1.4s both; }
+.s-close2.active .pB { animation: seqInR .6s var(--ease-out) 1.4s both; }
+.s-close2.active .cap { animation: seqIn .6s var(--ease-out) 2.4s both; }
 .s-close3 { background: var(--brand); color: var(--on-brand); }
-.s-close3 .copy { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 56px; }
-.s-close3 h1 { margin: 0; font-size: 160px; line-height: 160px; font-weight: 700; letter-spacing: -.02em; }
-.s-close3 .ask { margin: 0; font-size: 56px; line-height: 68px; color: var(--tint); max-width: 1500px; }
-.s-close3 .ask b { color: #fff; }
-.s-close3.active .ask { animation: riseIn 1s var(--ease-out) 1.4s both; }
-.s-close3.active h1 { animation: riseIn 1s var(--ease-out) .2s both; }
+.s-close3 .copy { position: absolute; inset: 0 0 260px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 56px; }
+.s-close3 h1 { margin: 0; font-size: 128px; line-height: 144px; letter-spacing: -.02em; }
+.s-close3 .l1 { font-weight: 500; color: var(--tint); }
+.s-close3 .l2 { font-weight: 700; color: #fff; }
+.s-close3 .copy { gap: 40px; }
+.s-close3.active .l1 { animation: riseIn 1s var(--ease-out) .2s both; }
+.s-close3.active .l2 { animation: riseIn 1s var(--ease-out) 1.4s both; }
 .s-close3 .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; }
 
 /* ---------- notes + hint ---------- */
@@ -282,16 +289,15 @@ body.idle #hint { opacity: 0; }
   .s-order .bB, .s-order .bG { opacity: 0 !important; }
   .s-plain .labP, .s-plain .arr { opacity: 1 !important; }
   .s-plain .pl { clip-path: none !important; transform: none !important; }
-  .s-close1 .b, .s-close2 .pB, .s-close2 .tB, .s-close2 .arrow, .s-close2 .cap { opacity: 1 !important; transform: none !important; }
+  .s-close1 .b { opacity: 1 !important; transform: none !important; }
+  .s-close2.active * { animation: none !important; opacity: 1 !important; transform: none !important; }
   #notes, #hint { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 /* ---------- 10. Say what you would do next (LMC07 Future action: main points, then the detail wipes in) ---------- */
-.s-next .nx-title { position: absolute; left: 160px; top: 30px; margin: 0; font-size: 64px; line-height: 80px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
 .s-next .full { clip-path: inset(0 0 100% 0); transition: clip-path 1.8s linear; }
 .s-next.step-1 .full { clip-path: inset(0 0 0 0); }
-.s-next.active .nx-title { animation: riseIn 1s var(--ease-out) .2s both; }
 .s-next.active img:first-of-type { animation: kenIn 1.6s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .s-next .full { clip-path: none !important; } }
 
@@ -302,4 +308,14 @@ body.idle #hint { opacity: 0; }
 .s-ask h2 { top: 159px; }
 .s-ask .lab { top: 295px; }
 .s-ask .est { top: 850px; }
+
+/* 14. closing: name and LinkedIn QR placeholder */
+.s-close3 .me { position: absolute; left: 0; right: 0; bottom: 84px; display: flex; align-items: center; justify-content: center; gap: 48px; }
+.s-close3 .qr { width: 200px; height: 200px; box-sizing: border-box; border: 4px dashed rgba(230, 238, 240, .6); border-radius: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: var(--tint); }
+.s-close3 .qr span { font-size: 34px; font-weight: 700; }
+.s-close3 .qr small { font-size: 26px; }
+.s-close3 .who { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.s-close3 .who b { font-size: 64px; line-height: 72px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
+.s-close3 .who small { font-size: 34px; color: var(--tint); }
+.s-close3.active .me { animation: riseIn 1s var(--ease-out) 2.3s both; }
 

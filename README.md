@@ -43,10 +43,10 @@ In the browser, print the page (Ctrl+P), choose "Save as PDF", set margins to No
 8. **Plain words: 3000x.** (exploratory) Your LMC03 "3000x faster" slide, full frame, with a green "Plain words" pill.
 9. **Plain words: Tool, Purpose, Impact.** (exploratory) Your LMC07 scraper-tool slide, as originally presented (CSIS name, MELCOM logo and the three figures for lines, hours and salaries blurred).
 10. **Say what you would do next.** (exploratory) Intro, same layout as slide 7. Red "Wait to be asked": three questions the room would ask (Next step? What do you need? By when?). Click: green "Say it first" answers slide out beside them (example wording only).
-11. **Say what you would do next: LMC07 example.** (draft) Title, then your LMC07 "Future action" slide in the slide-3 frame, showing only the three main points. Click: the sub-points wipe in from the top. The two images are the full slide and a copy with the sub-points painted out (no names, no money, no CSIS or MELCOM).
+11. **Say what you would do next: LMC07 example.** (draft) Green "Example" pill, then your LMC07 "Future action" slide in the slide-3 frame, showing only the three main points. Click: the sub-points wipe in from the top. The two images are the full slide and a copy with the sub-points painted out (no names, no money, no CSIS or MELCOM).
 12. **Closing 1: LMC meetings are the perfect place to practise your craft.** (draft) Click: three green bubbles arrive one after another: "Lead with your result", "Say it in plain words", "Say what you would do next".
-13. **Closing 2: Same meeting. Two years apart.** (draft) The LMC01 flowchart ("Then"); click: the LMC07 workflow ("Now") and "Same person. Same meeting. Practice shows."
-14. **Closing 3: Simple is better.** (draft) Dark blue title, then "Next meeting: pick one slide and make it simpler." arrives by itself after about 1.4 seconds, no click.
+13. **Closing 2: Same person. Two years apart.** (draft) No click. By itself, one item after the other: the title, the LMC01 flowchart ("Then") with the arrow, the LMC07 workflow ("Now"), then "It's all about trying and practising."
+14. **Closing 3: Simple is better.** (draft) Dark blue. "Next meeting, don't overcomplicate it." rises in, then "Simple is better." arrives by itself after about 1.4 seconds, no click, same size. Then the presenter's name and a dashed QR placeholder for LinkedIn (replace it with the real code).
 
 ## To do
 

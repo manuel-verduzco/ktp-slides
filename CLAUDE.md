@@ -14,7 +14,7 @@ Cloud sessions can start from an old copy of this repo. Before any work, run `gi
 
 - Slides 1 to 9 are built.
 - Slide 10 is the intro for the third habit (slide-7 layout: red "Wait to be asked" questions, click, green "Say it first" answers; example wording only). Slide 11 is the example: "Say what you would do next." The user's LMC07 "Future action" slide in the slide-3 frame (two images in `assets/img`: full, and main points only); one click wipes the sub-points in from the top. The user approved using this slide image; it has no names, money, CSIS or MELCOM.
-- Slides 12 to 14 are the closing set: practise at LMC meetings, same meeting two years apart, "Simple is better." with the challenge "Next meeting: pick one slide and make it simpler."
+- Slides 12 to 14 are the closing set: practise at LMC meetings, same person two years apart, "Next meeting, don't overcomplicate it." then "Simple is better." (same size), with the presenter's name and a LinkedIn QR placeholder
 - `README.md` lists every slide, the keys, and a To do section.
 
 ## Style to keep
