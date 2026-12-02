@@ -313,9 +313,7 @@ body.idle #hint { opacity: 0; }
 
 /* 14. closing: name and LinkedIn QR placeholder */
 .s-close3 .me { position: absolute; left: 0; right: 0; bottom: 84px; display: flex; align-items: center; justify-content: center; gap: 48px; }
-.s-close3 .qr { width: 200px; height: 200px; box-sizing: border-box; border: 4px dashed rgba(230, 238, 240, .6); border-radius: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: var(--tint); }
-.s-close3 .qr span { font-size: 34px; font-weight: 700; }
-.s-close3 .qr small { font-size: 26px; }
+.s-close3 .qr { width: 220px; height: 220px; display: block; border-radius: 20px; image-rendering: pixelated; }
 .s-close3 .who { display: flex; flex-direction: column; gap: 10px; text-align: left; }
 .s-close3 .who b { font-size: 64px; line-height: 72px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
 .s-close3 .who small { font-size: 34px; color: var(--tint); }
