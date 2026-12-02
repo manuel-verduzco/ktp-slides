@@ -3,6 +3,7 @@
   var deck = document.getElementById('deck');
   var slides = Array.prototype.slice.call(deck.querySelectorAll('.slide'));
   var notes = document.getElementById('notes');
+  var num = document.getElementById('num');
   var i = 0, step = 0, timer = null;
 
   function fit() {
@@ -26,6 +27,8 @@
   }
   function updateUi() {
     if (notes) notes.querySelector('p').textContent = slides[i].dataset.notes || '';
+    num.textContent = (i + 1) + ' / ' + slides.length;
+    num.classList.toggle('hide', i === 0 || i === slides.length - 1);
     history.replaceState(null, '', '#' + (i + 1));
   }
 

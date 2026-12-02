@@ -254,6 +254,15 @@ h1, p, figure { margin: 0; }
 .s-close3.active .l2 { animation: riseIn 1s var(--ease-out) 1.4s both; }
 .s-close3 .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; }
 
+/* ---------- slide number: small, bottom right, hidden on the first and last slides ---------- */
+#num {
+  position: absolute; right: 36px; bottom: 34px; z-index: 5; pointer-events: none;
+  font-size: 26px; line-height: 1; font-weight: 500; letter-spacing: .04em; font-variant-numeric: tabular-nums;
+  color: var(--ink); opacity: .45; transition: opacity .6s;
+}
+#num.hide { opacity: 0; }
+#deck:has(.s-hooked.active) #num { color: #fff; }
+
 /* ---------- notes + hint ---------- */
 #notes {
   position: fixed; left: 0; right: 0; bottom: 0; padding: 18px 32px; font: 20px/1.5 var(--font);
