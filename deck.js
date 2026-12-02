@@ -27,7 +27,7 @@
   }
   function updateUi() {
     if (notes) notes.querySelector('p').textContent = slides[i].dataset.notes || '';
-    num.textContent = (i + 1) + ' / ' + slides.length;
+    num.textContent = i + 1;
     num.classList.toggle('hide', i === 0 || i === slides.length - 1);
     history.replaceState(null, '', '#' + (i + 1));
   }
