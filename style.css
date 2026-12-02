@@ -244,11 +244,12 @@ h1, p, figure { margin: 0; }
 .s-close2.active .pB { animation: seqInR .6s var(--ease-out) 1.4s both; }
 .s-close2.active .cap { animation: seqIn .6s var(--ease-out) 2.4s both; }
 .s-close3 { background: var(--brand); color: var(--on-brand); }
-.s-close3 .copy { position: absolute; inset: 0 0 260px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 56px; }
+.s-close3 .copy { position: absolute; inset: 0 0 24px 0; transition: transform 1.2s cubic-bezier(.45, .05, .35, 1); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 56px; }
 .s-close3 h1 { margin: 0; font-size: 128px; line-height: 144px; letter-spacing: -.02em; }
 .s-close3 .l1 { font-weight: 500; color: var(--tint); }
 .s-close3 .l2 { font-weight: 700; color: #fff; }
 .s-close3 .copy { gap: 40px; }
+.s-close3.step-1 .copy { transform: translateX(-305px) scale(.78); }
 .s-close3.active .l1 { animation: riseIn 1s var(--ease-out) .2s both; }
 .s-close3.active .l2 { animation: riseIn 1s var(--ease-out) 1.4s both; }
 .s-close3 .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; }
@@ -312,10 +313,9 @@ body.idle #hint { opacity: 0; }
 .s-ask .est { top: 850px; }
 
 /* 14. closing: name and LinkedIn QR placeholder */
-.s-close3 .me { position: absolute; left: 0; right: 0; bottom: 119px; display: flex; align-items: center; justify-content: center; gap: 48px; }
-.s-close3 .qr { width: 220px; height: 220px; display: block; border-radius: 20px; image-rendering: pixelated; }
-.s-close3 .who { display: flex; flex-direction: column; gap: 10px; text-align: left; }
-.s-close3 .who b { font-size: 64px; line-height: 72px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
-.s-close3 .who small { font-size: 34px; color: var(--tint); }
-.s-close3.active .me { animation: riseIn 1s var(--ease-out) 2.3s both; }
+.s-close3 .me { position: absolute; top: 0; right: 120px; bottom: 24px; width: 520px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; text-align: center; opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out) .8s, transform .8s var(--ease-out) .8s; }
+.s-close3.step-1 .me { opacity: 1; transform: none; }
+.s-close3 .qr { width: 420px; height: 420px; display: block; border-radius: 20px; image-rendering: pixelated; }
+.s-close3 .who { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.s-close3 .who small { font-size: 40px; white-space: nowrap; color: var(--tint); }
 
