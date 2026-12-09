@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simple is better</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
-  <link rel="stylesheet" href="style.css?v=97">
+  <link rel="stylesheet" href="style.css?v=119">
 </head>
 <body>
 <div id="stage">
@@ -25,6 +25,21 @@
         <div style="flex:2;background:var(--signal)"></div>
         <div style="flex:1;background:var(--alert)"></div>
       </div>
+    </section>
+
+    <!-- 2. About me (rough sketch): a scattered collage of picture placeholders. The small labels are reminders only; remove them when the real photos go in. Plays on its own: the personal pictures arrive. One click: they shift apart and the career pictures arrive. -->
+    <section class="slide s-about" data-transition="fade" data-steps="1"
+      data-notes="About me. Let the pictures do the talking. First the personal side: family, Mexico, photography, I enjoy cooking, travelling. Click: the pictures shift apart and the career side arrives: biomedical engineering, University of Essex, data science, my current company.">
+      <div class="ph pic t1"><img src="assets/img/photo-family.jpg?v=1" alt="A family of four smiling on a bridge in front of the London Eye" style="object-position: 50% 62%"></div>
+      <div class="ph flag t2"><img src="assets/img/mexico-flag.webp?v=2" alt="Flag of Mexico"></div>
+      <div class="ph pic t12"><img src="assets/img/photo-flat.jpg?v=1" alt="Sunlit shelves in a living room with bottles, frames and a football scarf"></div>
+      <div class="ph pic t4"><img src="assets/img/photo-cooking.jpg?v=1" alt="Five glass boxes of home-cooked chicken and vegetables on a kitchen worktop"></div>
+      <div class="ph pic t5"><img src="assets/img/photo-beach.jpg?v=1" alt="A pine tree above a quiet beach on the coast"></div>
+      <div class="ph pic t6"><img src="assets/img/photo-biomedical.jpg?v=1" alt="Engineers examining a prosthetic hand"><span class="badge b-tec b-left"><img src="assets/img/logo-tec-de-monterrey.png?v=1" alt="Tecnológico de Monterrey"></span></div>
+      <div class="ph pic t8"><img src="assets/img/photo-data-science.jpg?v=1" alt="Hands typing on a laptop with charts and data flows floating above the keyboard"><span class="badge b-essex"><img src="assets/img/logo-university-of-essex.png?v=1" alt="University of Essex"></span></div>
+      <div class="ph pic logo t9"><img src="assets/img/mel-aviation-logo.png?v=1" alt="MEL Aviation Ltd logo"><span class="badge b-innovate b-left"><img src="assets/img/logo-innovate-uk.png?v=1" alt="Innovate UK"></span></div>
+      <div class="ph pic t10"><img src="assets/img/photo-bar-casi.jpg?v=1" alt="A small bar on a street corner with a bike-share stand outside"></div>
+      <div class="ph pic t11"><img src="assets/img/photo-tennis.jpg?v=1" alt="A tennis player serving on a grass court in a packed stadium"></div>
     </section>
 
     <!-- 2. Technical details: jargon drifts around, then clears on click -->

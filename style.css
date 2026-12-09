@@ -254,6 +254,49 @@ h1, p, figure { margin: 0; }
 .s-close3.active .l2 { animation: riseIn 1s var(--ease-out) 1.4s both; }
 .s-close3 .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; }
 
+/* ---------- About me (rough sketch): a scattered collage. Personal pictures arrive by themselves, one click shifts them apart and brings in the career pictures ---------- */
+.s-about { background: var(--surface); }
+.s-about .ph { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); rotate: var(--r); translate: var(--dx, 0px) var(--dy, 0px); transition: translate 1.1s cubic-bezier(.45, .05, .35, 1); opacity: 0;
+  border: 4px dashed rgba(28, 35, 48, .3); background: var(--tint); border-radius: 40px 40px 40px 8px; box-shadow: 0 14px 30px rgba(28, 35, 48, .12);
+  display: flex; flex-direction: column; gap: 16px; align-items: center; justify-content: center; overflow: hidden; }
+.s-about .t2, .s-about .t4, .s-about .t6, .s-about .t8 { border-radius: 40px 40px 8px 40px; }
+.s-about.step-1 .ph { translate: 0px 0px; }
+.s-about .note { padding: 0 16px; text-align: center; font-size: 30px; line-height: 38px; font-weight: 700; color: rgba(28, 35, 48, .6); }
+.s-about .ph svg { width: 72px; height: 72px; fill: rgba(28, 35, 48, .22); }
+.s-about .flag, .s-about .pic { border: 0; background: none; padding: 0; }
+.s-about .flag img, .s-about .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.s-about .pic.logo { background: #fff; }
+.s-about .pic.logo > img { box-sizing: border-box; padding: 20px 22px 62px; object-fit: contain; }
+.s-about .pic { overflow: visible; }
+.s-about .pic > img { border-radius: inherit; }
+.s-about .badge { position: absolute; right: -14px; bottom: -14px; display: flex; padding: 10px 16px; background: #fff; border-radius: 16px; box-shadow: 0 8px 22px rgba(28, 35, 48, .24); }
+.s-about .badge.b-left { right: auto; left: -14px; }
+.s-about .badge img { display: block; width: auto; }
+.s-about .b-tec img { height: 38px; }
+.s-about .b-essex img { height: 52px; }
+.s-about .b-innovate img { height: 46px; }
+@keyframes popIn { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+.s-about .t1 { --x:60px; --y:50px; --w:390px; --h:520px; --r:-4deg; --dx:40px; --dy:150px; }
+.s-about .t2 { --x:1440px; --y:60px; --w:420px; --h:240px; --r:5deg; --dx:-20px; --dy:180px; }
+.s-about .t12 { --x:580px; --y:40px; --w:280px; --h:414px; --r:3deg; --dx:40px; --dy:240px; }
+.s-about .t4 { --x:1080px; --y:40px; --w:290px; --h:374px; --r:-3deg; --dx:-20px; --dy:140px; }
+.s-about .t5 { --x:1000px; --y:420px; --w:490px; --h:374px; --r:4deg; --dx:120px; --dy:130px; }
+.s-about .t6 { --x:80px; --y:620px; --w:400px; --h:301px; --r:3deg; }
+.s-about .t8 { --x:870px; --y:815px; --w:400px; --h:212px; --r:2deg; }
+.s-about .t10 { --x:1520px; --y:380px; --w:360px; --h:268px; --r:-4deg; }
+.s-about .t11 { --x:520px; --y:470px; --w:420px; --h:313px; --r:-3deg; }
+.s-about .t9 { --x:1520px; --y:688px; --w:360px; --h:330px; --r:-3deg; }
+.s-about.active .t1 { animation: popIn .6s var(--ease-out) 0.2s both; }
+.s-about.active .t2 { animation: popIn .6s var(--ease-out) 0.6s both; }
+.s-about.active .t12 { animation: popIn .6s var(--ease-out) 1.0s both; }
+.s-about.active .t4 { animation: popIn .6s var(--ease-out) 1.4s both; }
+.s-about.active .t5 { animation: popIn .6s var(--ease-out) 1.8s both; }
+.s-about.step-1 .t6 { animation: popIn .6s var(--ease-out) 0.9s both; }
+.s-about.step-1 .t8 { animation: popIn .6s var(--ease-out) 1.7s both; }
+.s-about.step-1 .t10 { animation: popIn .6s var(--ease-out) 2.5s both; }
+.s-about.step-1 .t11 { animation: popIn .6s var(--ease-out) 2.9s both; }
+.s-about.step-1 .t9 { animation: popIn .6s var(--ease-out) 2.1s both; }
+
 /* ---------- slide number: small, bottom right, hidden on the first and last slides ---------- */
 #num {
   position: absolute; right: 36px; bottom: 34px; z-index: 5; pointer-events: none;
@@ -303,6 +346,8 @@ body.idle #hint { opacity: 0; }
   .s-plain .pl { clip-path: none !important; transform: none !important; }
   .s-close1.active .b { animation: none !important; opacity: 1 !important; transform: none !important; }
   .s-close2.active * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .s-about .ph { opacity: 1 !important; transform: none !important; animation: none !important; }
+  .s-about .ph { translate: 0px 0px !important; }
   #notes, #hint { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
