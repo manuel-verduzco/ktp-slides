@@ -19,7 +19,7 @@ A small slide number sits in the bottom-right corner (just the number, hidden on
 ## The slides
 
 1. **Title.** The words rise in, and the colour strip wipes down the right edge.
-2. **About me.** A scattered picture collage, no text on the slide. It plays on its own: family, Mexico flag, cooking, the beach and a few photos of your own arrive, tilted and unaligned. Click: they shift aside and the career side arrives: biomedical engineering (Tecnológico de Monterrey badge), data science (University of Essex badge), MEL Aviation Ltd (Innovate UK badge), plus Bar Casi, tennis and the home photo. The talking points are in the speaker notes.
+2. **About me.** A scattered picture collage, no text on the slide and no clicks. Every picture glides in together as the slide arrives: family, Mexico flag, home, cooking, the beach, Bar Casi and tennis, plus the career side (biomedical engineering with a Tecnológico de Monterrey badge, data science with a University of Essex badge, MEL Aviation Ltd with an Innovate UK badge). The talking points are in the speaker notes.
 3. **We get hooked on the technical details.** Common data science and AI jargon (fine-tuning, feature extraction, embeddings and so on) drifts around the headline. Click once: it scatters and the second line lands.
 4. **LMC01 "Currently".** Full screen, with a slow push-in.
 5. **LMC07 "Our final workflow".** Pushes in from the right.
