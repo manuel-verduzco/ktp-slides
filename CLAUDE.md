@@ -8,14 +8,14 @@ The HTML slide deck for the talk "Simple is better": presenting results to the p
 
 ## First step in every session
 
-Cloud sessions can start from an old copy of this repo. Before any work, run `git fetch origin` and base your branch on `origin/main` (for example `git checkout -B draft origin/main`). Check that `git log --oneline -3` shows the latest commit and that `CLAUDE.md` and slides 1 to 14 are in the working folder.
+Cloud sessions can start from an old copy of this repo. Before any work, run `git fetch origin` and base your branch on `origin/main` (for example `git checkout -B draft origin/main`). Check that `git log --oneline -3` shows the latest commit and that `CLAUDE.md` and slides 1 to 15 are in the working folder.
 
 ## Where it stands
 
-- Slides 1 to 9 are built.
-- Slide 10 is the intro for the third habit (slide-7 layout: red "Wait to be asked" questions, click, green "Say it first" answers; example wording only). Slide 11 is the example: "Say what you would do next." The user's LMC07 "Future action" slide in the slide-3 frame (two images in `assets/img`: full, and main points only); one click wipes the sub-points in from the top. The user approved using this slide image; it has no names, money, CSIS or MELCOM.
-- Slides 12 to 14 are the closing set: practise at LMC meetings, same person two years apart, "Next meeting, don't overcomplicate it." then "Simple is better." (same size). Slide 14 has two steps: the text first, then one click slides it left and shows the LinkedIn QR code (`assets/img/linkedin-qr.png`) with "Scan to connect on LinkedIn" (no name, on purpose).
-- A small slide number (just the number) sits bottom right, hidden on slides 1 and 14. `favicon.svg` is the three-colour strip.
+- Slides 1 to 10 are built. Slide 2 is "About me": a no-text picture collage (family, Mexico flag, cooking, own photos, career pictures with small logo badges), one click shifts the first group and brings in the rest. The photos are the user's own except the biomedical and data science ones (look like stock). The repo is public, so these photos are public once pushed.
+- Slide 11 is the intro for the third habit (slide-8 layout: red "Wait to be asked" questions, click, green "Say it first" answers; example wording only). Slide 12 is the example: "Say what you would do next." The user's LMC07 "Future action" slide in the slide-4 frame (two images in `assets/img`: full, and main points only); one click wipes the sub-points in from the top. The user approved using this slide image; it has no names, money, CSIS or MELCOM.
+- Slides 13 to 15 are the closing set: practise at LMC meetings, same person two years apart, "Next meeting, don't overcomplicate it." then "Simple is better." (same size). Slide 15 has two steps: the text first, then one click slides it left and shows the LinkedIn QR code (`assets/img/linkedin-qr.png`) with "Scan to connect on LinkedIn" (no name, on purpose).
+- A small slide number (just the number) sits bottom right, hidden on slides 1 and 15. `favicon.svg` is the three-colour strip.
 - `README.md` lists every slide, the keys, and a To do section.
 
 ## Style to keep
@@ -43,12 +43,12 @@ An earlier cloud session got a GitHub 403 (`repo_not_connected`). The Claude Git
 
 ## Open decisions
 
-- **Slide 9 has blurred numbers.** The LMC07 "Impact of the project" slide has the CSIS tool name, the MELCOM logo and the three figures (lines processed, labour hours, salaries) blurred. The 5 and 30,000 items/hour, 30% and 9,600 workers figures stay visible.
+- **Slide 10 has blurred numbers.** The LMC07 "Impact of the project" slide has the CSIS tool name, the MELCOM logo and the three figures (lines processed, labour hours, salaries) blurred. The 5 and 30,000 items/hour, 30% and 9,600 workers figures stay visible.
 
 ## Decisions that look odd but are on purpose
 
-- **Slide 7 holds back two answers.** NSN and NCAGE (acronyms from the user's own role) get their plain wording only on a second click. The user wants to use them as live examples first and let the audience guess.
-- **Slides 8 and 9 use the user's own slides** (LMC03 and LMC07) as good examples. Own examples belong on the later slides; the early ones stay generic.
+- **Slide 8 holds back two answers.** NSN and NCAGE (acronyms from the user's own role) get their plain wording only on a second click. The user wants to use them as live examples first and let the audience guess.
+- **Slides 9 and 10 use the user's own slides** (LMC03 and LMC07) as good examples. Own examples belong on the later slides; the early ones stay generic.
 
 ## How to preview
 
